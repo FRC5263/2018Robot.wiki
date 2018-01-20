@@ -5,4 +5,6 @@ Welcome to the 2018Robot wiki!
 
 [Fix eclipse JDK](http://www.matsim.org/docs/devguide/eclipse/jdk)
 
-[reference respository](https://github.com/BitBucketsFRC4183/FRC2018PowerUp)
+[command based reference respository](https://github.com/BitBucketsFRC4183/FRC2018PowerUp)
+
+[not command based reference repository (cheesy poofs)](https://github.com/Team254/FRC-2017-Public)
